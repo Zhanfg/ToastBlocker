@@ -32,4 +32,4 @@ GitHub Actions 会执行相同命令并上传 `app-debug.apk`。
 
 ## 许可证
 
-MIT
+MITNC-1.0
